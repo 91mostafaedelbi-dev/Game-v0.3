@@ -1,0 +1,15 @@
+{
+  "name": "Adventure Island",
+  "short_name": "Adventure",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#8EC5FC",
+  "theme_color": "#8EC5FC",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1055/1055687.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
